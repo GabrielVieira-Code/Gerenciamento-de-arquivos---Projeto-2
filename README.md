@@ -1,39 +1,64 @@
-Projeto 2 — Gerenciamento de Arquivos
-Descrição
+📂 Projeto 2 — Gerenciamento de Arquivos
+✨ Descrição
 
-Este é um projeto simples em Python que implementa um sistema de gerenciamento de arquivos. Ele permite cadastrar, listar e excluir registros em um arquivo de texto usando a função open() do Python.
+Este projeto em Python oferece um sistema simples e eficiente para gerenciamento de arquivos de texto. Com ele, você pode:
 
-Funcionalidades
+Cadastrar registros 📑
 
-Adicionar registro ✏️: Permite adicionar um novo registro ao arquivo.
+Listar registros 📋
 
-Listar registros 📄: Exibe todos os registros armazenados no arquivo.
+Excluir registros 🗑️
+
+Tudo isso utilizando a função open() do Python.
+
+🧑‍💻 Funcionalidades
+
+Adicionar registro ✏️: Insira novos registros no arquivo.
+
+Listar registros 📄: Exibe todos os registros já armazenados.
 
 Excluir registro ❌: Remove um registro específico do arquivo.
 
-Requisitos
+⚙️ Requisitos
 
 Python 3.8 ou superior.
 
-Estrutura de Arquivos
+📁 Estrutura do Projeto
 
-O projeto possui a seguinte estrutura:
+A estrutura do seu projeto será assim:
 
 /Projeto-2
 │
-├── arquivo_manager.py  # Arquivo principal com a lógica de gerenciamento
-└── dados.txt           # Arquivo de dados (será criado automaticamente, se não existir)
+├── arquivo_manager.py  # Script principal que gerencia as operações
+└── dados.txt           # Arquivo de dados (criado automaticamente, se não existir)
 
-Execução
+🚀 Execução
 
-Para rodar o projeto, basta executar o arquivo arquivo_manager.py no seu terminal. O script irá gerenciar o arquivo dados.txt, que será criado automaticamente caso não exista.
+Para rodar a aplicação, basta executar o seguinte comando no terminal:
 
 python arquivo_manager.py
 
-Observações
 
-O arquivo dados.txt será criado automaticamente se não existir na primeira execução.
+Ao rodar o script, o arquivo dados.txt será gerado automaticamente caso não exista. Ele conterá os registros gerenciados pela aplicação.
 
-As operações são feitas diretamente no arquivo dados.txt, que pode ser editado manualmente caso necessário.
+💡 Observações
 
-O script oferece um menu interativo para escolher qual operação realizar (adicionar, listar ou excluir registros).
+O arquivo dados.txt será criado automaticamente na primeira execução, caso não exista.
+
+O script apresenta um menu interativo para você escolher qual operação deseja realizar: adicionar, listar ou excluir registros.
+
+Os registros são armazenados diretamente no arquivo dados.txt, que pode ser editado manualmente se necessário.
+
+📌 Exemplo de Uso
+
+Após rodar o script, você verá um menu interativo no terminal:
+
+Menu:
+1. Adicionar registro
+2. Listar registros
+3. Excluir registro
+4. Sair
+Escolha uma opção:
+
+
+Escolha uma opção e siga as instruções no terminal para gerenciar seus registros!
